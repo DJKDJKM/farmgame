@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvest Haven - A Farming Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>🌾 Harvest Haven</h1>
+            <div class="stats-bar">
+                <div class="stat">
+                    <span class="stat-label">💰 Gold:</span>
+                    <span id="gold">100</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">📅 Day:</span>
+                    <span id="day">1</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">🌸 Season:</span>
+                    <span id="season">Spring</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">⚡ Energy:</span>
+                    <span id="energy">100</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="sidebar">
+                <div class="panel">
+                    <h2>🌱 Seeds</h2>
+                    <div id="seedShop" class="shop-items"></div>
+                </div>
+                <div class="panel">
+                    <h2>🎒 Inventory</h2>
+                    <div id="inventory" class="inventory-items"></div>
+                </div>
+                <div class="panel">
+                    <h2>🏪 Market</h2>
+                    <div id="market" class="market-items"></div>
+                </div>
+            </div>
+
+            <div class="farm-area">
+                <div class="farm-controls">
+                    <button id="nextDayBtn" class="btn btn-primary">💤 Sleep (Next Day)</button>
+                    <button id="waterAllBtn" class="btn btn-secondary">💧 Water All</button>
+                </div>
+                <div id="farm" class="farm-grid"></div>
+            </div>
+        </div>
+
+        <div class="message-log">
+            <div id="messages"></div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
